@@ -16,4 +16,9 @@ A several of interface represents how users do the interaction on sending and dr
 
 ### Open bottle
 ![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/Design%20Assests/interaction3.png)
-The partner can receive bottle or message from another. 
+The partner can receive a bottle or message from another. We add an interaction that opening bottle cork pop up the message. Additionally, the user can swipe up, go the category and find the message where he/she post. The reason we add this interaction is to make the information more mysterious, compared with genal information send.
+
+
+### User Profile
+![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/Design%20Assests/interaction4.png)
+The user profile interface present basic user's information, the number of bottles and images they post. Users can filter the time and view all content ordered by the timeline
