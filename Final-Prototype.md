@@ -8,4 +8,3 @@ The link for prototype:
 ## Interaction
 ### 
 
-![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/Design%20Assests/background_colour.PNG)
