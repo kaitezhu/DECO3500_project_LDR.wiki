@@ -8,3 +8,7 @@ The link for prototype:
 ## Interaction
 ### 
 ![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/Design%20Assests/interaction1.png)
+Two images indicate the Frontpage and 'time' interface respectively. Users click on the front page and go to the time screen. For the time screen, users set up a time based on the time from the partner's current location. And, the time screen shows both the local time of their partner and the current time. 
+
+### 
+![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/Design%20Assests/interaction2.png)
