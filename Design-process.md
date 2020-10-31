@@ -40,8 +40,7 @@ In addition, there are time function and user profile function. The time functio
 
 The last is the detailed information interface. On these two interfaces, it can see that the bottle information sent by the user and the bottle sent to the user by the partner. The user can recall and view the thoughts, music, movies they shared.
 
-![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/wiki%20pics/%E6%88%AA%E5%B1%8F2020-10-31%20%E4%B8%8A%E5%8D%8811.49.19.png)
-![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/wiki%20pics/%E6%88%AA%E5%B1%8F2020-10-31%20%E4%B8%8A%E5%8D%8811.49.41.png)
+![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/wiki%20pics/%E6%88%AA%E5%B1%8F2020-10-31%20%E4%B8%8A%E5%8D%8811.49.19.png)![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/wiki%20pics/%E6%88%AA%E5%B1%8F2020-10-31%20%E4%B8%8A%E5%8D%8811.49.41.png)
 
 
 
