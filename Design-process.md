@@ -23,11 +23,11 @@ The new function is a recommendation list. It is divided into five aspects: clot
 
 The purpose of the new feature is to add common topics so that couples in different places can also have topics to discuss.
 
+## Final prototype 
+
 After the second stand up, we are still not satisfied with the existing functions. The reason is that the recommendation list looks more like shopping software. But we kept the theme of "share idea", so we started the final prototype with the theme of "share".
 
  ![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/wiki%20pics/%E6%88%AA%E5%B1%8F2020-10-31%20%E4%B8%8A%E5%8D%8811.53.45.png)
-
-## Final prototype 
 
 In the final prototype, we have two main functions. The first is the share. Users can enter what they want to share in this interface and add labels. When the sending is completed, a small window will pop up, instructing you to put the shared content into a bottle and throw it into the other partner's sea.
 
