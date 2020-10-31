@@ -4,7 +4,7 @@
 * [Cultural Probe 1](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/User%20Testing/Cultural%20Probes/Cultural%20Probe%201.pdf)
 * [Cultural Probe 2](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/User%20Testing/Cultural%20Probes/Cultural%20Probe%202.pdf)
 
-Cultural Probes facilitate the generation and inspiration of ideas in our preliminary design stage.
+Cultural Probes facilitate the generation and inspiration of ideas in our preliminary design stage. The nature of long-distance romances meant they are dynamic and fragile, and even subtle details could result in profound influences in their course. As designers who devote to challenging the status quo of LDR, we need cultural probes to peek into the lives, values, thoughts and concerns of partners who are separated from each other. As our target audiences are young Asians in an LDR, we sent two cultural probes to a Chinese and a Japanese couple, respectively.
 
 ![CP Demo](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/User%20Testing/Cultural%20Probes/Cultural%20Probe%20Demo.jpg)
 
