@@ -1,4 +1,4 @@
-Welcome to the DECO3500_project_LDR wiki!
+Welcome to the TakeUrHeart Wiki!
 
 Here you could browse through our 
 [Background Research](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/Background%20Research),
