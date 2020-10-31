@@ -1,5 +1,5 @@
 ## Prototype 1
-At the beginning, our design concept was based on the video game's task tracking & achievement systems as the original design template, and the same task page was designed as the main function. Since the game has a task system and also has a ranking, these two functions are good to stimulate users to continue playing the game, so we initially planned to use this method to stimulate couples to continue to use our app to maintain communication. 
+At the beginning, our design concept was based on common video game's task tracking & achievement systems as the original design template, thus we proposed to design a task page as one of the main functions. Since the game has a task system and as well as a ranking system, these two functions are good to stimulate users' motivation to continue using the application, so we initially planned to use this method to stimulate couples to continue to use our app to maintain communication. 
 
 ![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/wiki%20pics/%E5%9B%BE%E7%89%87%201.png)
 
