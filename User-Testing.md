@@ -10,6 +10,7 @@ Cultural Probes facilitate the generation and inspiration of ideas in our prelim
 
 ## User Survey
 * [Survey Results](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/User%20Testing/Survey%20Questionnaires)
+Along with the inspirations from the cultural probes, we also require quantitative data to validate our design direction. We gave a Google Form survey to 21 participants to draw an objective picture of their values and preferences in LDRs.
 
 ## Interviews
 * [Interview Scripts](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/User%20Testing/User%20Interviews/interview.docx)
