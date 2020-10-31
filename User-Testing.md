@@ -6,7 +6,7 @@
 
 Cultural Probes facilitate the generation and inspiration of ideas in our preliminary design stage.
 
-
+![CP Demo](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/User%20Testing/Cultural%20Probes/Cultural%20Probe%20Demo.jpg)
 
 ## User Survey
 * [Survey Results](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/User%20Testing/Survey%20Questionnaires)
