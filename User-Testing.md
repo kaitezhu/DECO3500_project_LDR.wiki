@@ -8,8 +8,8 @@ Cultural Probes facilitate the generation and inspiration of ideas in our prelim
 
 ![CP Demo](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/User%20Testing/Cultural%20Probes/Cultural%20Probe%20Demo.jpg)
 
-## Findings
-From the probes, the insight we have obtained from it was that couples in long-distance settings have the tendency to communicate more often via different communication channels since the communication via computer-mediated communication channels is a good compensation for the absence of physical intimacy. On the other hand, it 
+### Findings
+From the probes, the insight we have obtained from it was that couples in long-distance settings have the tendency to communicate more often via different communication channels since the communication via computer-mediated communication channels is a good compensation for the absence of physical intimacy. On the other hand, it is more likely that couples in long-distance settings would have more common topics for daily communication, because they would put into more effort in maintaining the relationships.
 
 ## User Survey
 * [Survey Results](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/User%20Testing/Survey%20Questionnaires)
