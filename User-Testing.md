@@ -17,3 +17,5 @@ Along with the inspirations from the cultural probes, we also require quantitati
 
 ## Interviews
 * [Interview Scripts](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/User%20Testing/User%20Interviews/interview.docx)
+
+Last but not least, we interviewed two people who are involved in real LDRs to gather insights about the couple's view and experience in LDRs.
