@@ -2,7 +2,7 @@
 After we conducted our user evaluation and testing, we noticed that our prototype required some changes to the features since we have identified issues that it could not meet the requirement from users. For example, The Allocation Task feature that a feature provides a list of tasks for a couple to do within specific time domain and get the rewards from it could be improved as it is not suitable for users. Besides, our prototype lacks the detail of interaction when the user conducts the evaluation. Therefore, we considered improving the UI components and adding more specific interaction effects to support users' interaction and usability. We expected our users to feel comfortable and enjoyable when they interact with our prototype. We spent a huge effort and time on carrying out research, interviews and evaluation to create the high-fidelity prototype and achieved the perfect outcome for our users. The final prototype was presented and demonstrated in the exhibition.
 
 # High-Fidelity Prototype
-The link for prototype: 
+* [Working Prototype (can be viewed on mobile devices or web browser)](https://modao.cc/app/f2c9348fcbf6fd2bfd94d929637ba1e06e20442b?simulator_type=device&sticky)
 
 
 ## Interaction
