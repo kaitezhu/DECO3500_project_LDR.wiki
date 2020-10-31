@@ -6,8 +6,8 @@ Here you could browse through our
 [Prototype](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/Prototype_Third_Iteration)
 
 ## Links to High-fidelity Prototype & Exhibition Materials
-[Working Prototype (can be viewed on mobile devices or web browser)](https://modao.cc/app/f2c9348fcbf6fd2bfd94d929637ba1e06e20442b?simulator_type=device&sticky)
-[Promotional Material](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/Promotion%20Material)
+* [Working Prototype (can be viewed on mobile devices or web browser)](https://modao.cc/app/f2c9348fcbf6fd2bfd94d929637ba1e06e20442b?simulator_type=device&sticky)
+* [Promotional Material](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/Promotion%20Material)
 
 
 ## Problem Space
