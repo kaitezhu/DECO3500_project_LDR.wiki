@@ -1,3 +1,4 @@
+## Prototype 1
 At the beginning, our imagination was based on the game's task system as a template, and the same task page was designed as the main function. Because the game has a task system and also has a ranking, these two functions are good to stimulate users to continue playing the game, so we initially planned to use this method to stimulate couples to continue to use our app to maintain communication. 
 
 ![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/wiki%20pics/%E5%9B%BE%E7%89%87%201.png)
@@ -10,6 +11,7 @@ In addition, there are maps and chat functions. When one of the couples goes som
 
 The chat function has time, when users communicate, they can see the local time of others.
 
+## Prototype 2
 
 The first version of the prototype got some suggestions in the stand-up, for example, "task" is not suitable for a simple app, because it looks like a working system. So we have improved this part.
 
@@ -23,7 +25,9 @@ The purpose of the new feature is to add common topics so that couples in differ
 
 After the second stand up, we are still not satisfied with the existing functions. The reason is that the recommendation list looks more like shopping software. But we kept the theme of "share idea", so we started the final prototype with the theme of "share".
 
- ![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/wiki%20pics/%E6%88%AA%E5%B1%8F2020-10-31%20%E4%B8%8A%E5%8D%8811.53.45.png) 
+ ![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/wiki%20pics/%E6%88%AA%E5%B1%8F2020-10-31%20%E4%B8%8A%E5%8D%8811.53.45.png)
+
+## Final prototype 
 
 In the final prototype, we have two main functions. The first is the share. Users can enter what they want to share in this interface and add labels. When the sending is completed, a small window will pop up, instructing you to put the shared content into a bottle and throw it into the other partner's sea.
 
