@@ -18,7 +18,13 @@ Along with the inspirations from the cultural probes, we also require quantitati
 
 ![Survey Demo](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/User%20Testing/Survey%20Questionnaires/Q9-Q10.png)
 
+### Findings
+From the above survey results, it is evident that participants were highly anticipated about the thought-sharing system since they might have not experienced such feature in existing applications. On the other hand, the location-sharing system was not anticipated by them. 
+
 ## Interviews
 * [Interview Scripts](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/User%20Testing/User%20Interviews/interview.docx)
 
 Last but not least, we interviewed two people who are involved in real LDRs to gather insights about the couple's view and experience in LDRs. We talked to them about the condition of their relationships, how distance affects their relationships and their subjective emotions triggered by various aspects of their LDRs. 
+
+### Findings
+It can be easily concluded from the interview that the most preferred communication methods for couples in long-distance settings are phone calls and video chat, which are communication channels that enable more interaction between them. However, due to the time zones differences, the most frequently used channels message sending, which is an asynchronous communication with much higher flexibility.
