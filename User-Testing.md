@@ -14,7 +14,7 @@ From the probes, the insight we have obtained from it was that couples in long-d
 ## User Survey
 * [Survey Results](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/User%20Testing/Survey%20Questionnaires)
 
-Along with the inspirations from the cultural probes, we also require quantitative data to validate our design direction. We gave a Google Form survey to 21 participants to draw an objective picture of their values and preferences in LDRs. The survey comprises ten questions from basic demographics to their values and interests in romantic relationships. The screenshot below showcases participants' response to their preferences of sharing location and personal interests with partners.
+Along with the inspirations from the cultural probes, we also require quantitative data to validate our design direction. We gave a Google Form survey to 14 participants to draw an objective picture of their values and preferences in LDRs. The survey comprises ten questions from basic demographics to their values and interests in romantic relationships. The screenshot below showcases participants' response to their preferences of sharing location and personal interests with partners.
 
 ![Survey Demo](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/User%20Testing/Survey%20Questionnaires/Q9-Q10.png)
 
