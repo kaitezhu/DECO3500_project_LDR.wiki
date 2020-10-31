@@ -1,14 +1,11 @@
 # Welcome to the TakeUrHeart Wiki!
 
-Here you could browse through our 
-[Background Research](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/Background%20Research),
-[User Testing](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/User%20Testing) and
-[Prototype](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/Prototype_Third_Iteration)
-
-## Links to High-fidelity Prototype & Exhibition Materials
+## browse through our High-fidelity Prototype & Exhibition Materials
 * [Working Prototype (can be viewed on mobile devices or web browser)](https://modao.cc/app/f2c9348fcbf6fd2bfd94d929637ba1e06e20442b?simulator_type=device&sticky)
 * [Promotional Material](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/Promotion%20Material)
-
+* [Background Research](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/Background%20Research)
+* [User Testing](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/User%20Testing)
+* [Prototype](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/Prototype_Third_Iteration)
 
 ## Problem Space
 As stated in our project proposal, our problem space is using social & mobile computing technology to support interactive and asynchronous communication within couples in long-distance relationships.
