@@ -15,5 +15,4 @@ Here you could browse through our
 # Introduction:
 
 
-# Distributed Work
 
