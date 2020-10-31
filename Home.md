@@ -1,4 +1,4 @@
-Welcome to the TakeUrHeart Wiki!
+# Welcome to the TakeUrHeart Wiki!
 
 Here you could browse through our 
 [Background Research](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/Background%20Research),
@@ -10,7 +10,11 @@ Here you could browse through our
 [Promotional Material](https://github.com/kaitezhu/DECO3500_project_LDR/tree/master/Promotion%20Material)
 
 
-## Links to High-fidelity Prototype & Exhibition Materials
+## Problem Space
+As stated in our project proposal, our problem space is using social & mobile computing technology to support interactive and asynchronous communication within couples in long-distance relationships.
+
+## Design Process
+
 
 # Introduction:
 
