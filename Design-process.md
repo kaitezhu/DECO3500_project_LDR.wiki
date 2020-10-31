@@ -1,11 +1,11 @@
 ## Prototype 1
-At the beginning, our design concept was based on common video game's task tracking & achievement systems as the original design template, thus we proposed to design a task page as one of the main functions. Since the game has a task system and as well as a ranking system, these two functions are good to stimulate users' motivation to continue using the application, so we initially planned to use this method to stimulate couples to continue to use our app to maintain communication. 
+During the first iteration, our design concept was based on common video game's task tracking & achievement systems as the original design template, thus we proposed to design a task page as one of the main functions. Since the game has a task system and as well as a ranking system, these two functions have the potentials to stimulate users' motivation to continue using the application, so we believed that implementing the feature would likely to promote couples' motivation to communicate more often and maintain a healthier relationships.
 
 ![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/wiki%20pics/%E5%9B%BE%E7%89%87%201.png)
 
-When both parties complete the same task, the couple can get points, and the couple with the most points can enter the top few rankings and be seen by others in the community who use the app.
+If both parties within a couple complete the same task, points will be allocated to them, and the couple with the highest points will be displayed in the top ranking list and will be visible to other users in the app.
 
-In addition, there are maps and chat functions. When one of the couples goes someplace, he can add his location to the map and upload the photos he took in this place and why he came here in the notes. This way, when another one checks, she will know where her other half was and what he did in this place.
+Furthermore, functions of location-sharing and instant chatting were designed in the prototype. When one of the couples goes someplace, he can add his location to the map and upload the photos he took in this place and why he came here in the notes. This way, when another one checks, she will know where her other half was and what he did in this place.
 
 ![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/wiki%20pics/%E5%9B%BE%E7%89%87%202.png)
 
