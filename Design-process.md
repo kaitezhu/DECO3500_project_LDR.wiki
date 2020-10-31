@@ -1,5 +1,42 @@
-aaa
+At the beginning, our imagination was based on the game's task system as a template, and the same task page was designed as the main function. Because the game has a task system and also has a ranking, these two functions are good to stimulate users to continue playing the game, so we initially planned to use this method to stimulate couples to continue to use our app to maintain communication. 
 
+
+
+When both parties complete the same task, the couple can get points, and the couple with the most points can enter the top few rankings and be seen by others in the community who use the app.
+
+In addition, there are maps and chat functions. When one of the couples goes someplace, he can add his location to the map and upload the photos he took in this place and why he came here in the notes. This way, when another one checks, she will know where her other half was and what he did in this place.
+
+ 
+The chat function has time, when users communicate, they can see the local time of others.
+
+
+The first version of the prototype got some suggestions in the stand-up, for example, "task" is not suitable for a simple app, because it looks like a working system. So we have improved this part.
+
+ 
+
+The new function is a recommendation list. It is divided into five aspects: clothing, food, shelter, transportation and entertainment. When a user wants to share something with the other half (for example, clothes), she can add information about this cloth and some of her own thoughts and put it on the list. When the partner sees it, he can choose to refer to these opinions. If he chooses a product recommended by his partner, he can take a photo and express his thoughts on the item. If they want to discuss further, they can use the chat function to continue it.
+ 
+
+The purpose of the new feature is to add common topics so that couples in different places can also have topics to discuss.
+
+After the second stand up, we are still not satisfied with the existing functions. The reason is that the recommendation list looks more like shopping software. But we kept the theme of "share idea", so we started the final prototype with the theme of "share".
+
+  
+
+In the final prototype, we have two main functions. The first is the share. Users can enter what they want to share in this interface and add labels. When the sending is completed, a small window will pop up, instructing you to put the shared content into a bottle and throw it into the other partner's sea.
+
+  
+
+
+The second main function is "open the bottle". The user can view the bottle sent by the partner in his/her own sea. When the bottle is opened, he/she can see the message sent by the partner. This main function focuses on experiencing how to open the bottle cap. During this process, users will have a sense of anticipation and have a strong curiosity about the contents of the bottle, which can make the shared content more important.
+
+
+    
+
+
+In addition, there are time function and user profile function. The time function provides the local time of the user and the partner, so that the user can check the local time of the partner at any time to decide whether to send the bottle. The user profile function shows the number of bottles the user has sent and received. Users can also view shared photo information here, and view past comments on photos.
+
+The last is the detailed information interface. On these two interfaces, it can see that the bottle information sent by the user and the bottle sent to the user by the partner. The user can recall and view the thoughts, music, movies they shared.
 
 
 
