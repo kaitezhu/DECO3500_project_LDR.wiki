@@ -5,15 +5,15 @@ During the first iteration, our design concept was based on common video game's 
 
 If both parties within a couple complete the same task, points will be allocated to them, and the couple with the highest points will be displayed in the top ranking list and will be visible to other users in the app.
 
-Furthermore, functions of location-sharing and instant chatting were designed in the prototype. When one of the couples goes someplace, he can add his location to the map and upload the photos he took in this place and why he came here in the notes. This way, when another one checks, she will know where her other half was and what he did in this place.
+Furthermore, functions of location-sharing and instant chatting were designed in the prototype. If either partner within the couple, he can add his location to the map and upload the photos he took at this place and why he came here in the notes. This way, when another one checks, she will know where her other half was and what he did in this place.
 
 ![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/wiki%20pics/%E5%9B%BE%E7%89%87%202.png)
 
-The chat function has time, when users communicate, they can see the local time of others.
+The chat function displays local time of the partner, so that when users communicate, they can see the local time of others.
 
 ## Prototype 2
 
-The first version of the prototype got some suggestions in the stand-up, for example, "task" is not suitable for a simple app, because it looks like a working system. So we have improved this part.
+The first version of the prototype got some suggestions and feedback in the stand-up sessions. For example, "task" is not suitable for a long-distance communication app, because it would be tedious to force people complete the allocated tasks without much motivation. As a result, we decided to make improvement for this particular part. 
 
  ![](https://github.com/kaitezhu/DECO3500_project_LDR/blob/master/wiki%20pics/%E5%9B%BE%E7%89%87%203.png)
 
