@@ -14,6 +14,7 @@ Here you could browse through our
 As stated in our project proposal, our problem space is using social & mobile computing technology to support interactive and asynchronous communication within couples in long-distance relationships.
 
 ## Design Process
+For our project, the team specifically followed an HCI process that emphasizes on user-centered designs while our design concept and prototype have been iterated and tested in a series of stages.
 
 
 # Introduction:
